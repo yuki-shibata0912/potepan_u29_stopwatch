@@ -1,0 +1,71 @@
+/* 全体のリセットと中央寄せ */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Rounded Mplus 1c","Hiragino Maru Gothic Pro",sans-serif;
+    background: linear-gradient(#f7fbff,#dff2ff);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* 見出し */
+h3 {
+    margin-bottom: 16px;
+    color: #7bbcff;
+    font-weight: 700;
+}
+
+/* 時間表示 */
+#display {
+    font-size: 40px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    padding: 16px 32px;
+    border-radius: 8px;
+    background: #ffffff;
+    color: #7bbcff;
+    box-shadow: 0 2px 6px rgba(122,186,255,0.25);
+    margin-bottom: 24px;
+    border: 3px solid #dff2ff;
+}
+
+/* ボタン配置 */
+.buttons {
+    display: flex;
+    gap: 14px;
+}
+
+/* ボタン */
+.buttons button {
+    min-width: 90px;
+    padding: 12px 20px;
+    border-radius: 6px;
+    border: none;
+    font-size: 14px;
+    cursor: pointer;
+    color: white;
+    font-weight: 600;
+    transition: opacity 0.2s;
+}
+
+/* 個別カラー */
+#startBtn {
+    background: #a6d7ff;
+}
+#stopBtn {
+    background: #8cc3f6;
+}
+#resetBtn {
+    background: #cfe9ff;
+    color: #5a7fa3;
+}
+
+/* hovar(PCだけ) */
+@media screen and (min-width: 768px) {
+    .buttons button:hover {
+        opacity: 0.8;
+    }
+}
